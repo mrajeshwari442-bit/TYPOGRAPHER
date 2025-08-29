@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TYPOGRAPHER</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="wrapper">
+    <input type="text" class="input-field">
+    <div class="content-box">
+        <div class="settings">
+        <label for="levelSelect">Choose Level: </label>
+        <select id="levelSelect">
+          <option value="easy" selected>Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+        <label for="timeSelect">Choose Time: </label>
+        <select id="timeSelect">
+          <option value="30">30s</option>
+          <option value="60" selected>60s</option>
+          <option value="120">120s</option>
+        </select>
+      </div>
+      <div style="margin: 20px 0;"></div>
+      <div class="typing-text">
+        <p id="paragraph"</p>
+      </div>
+      <div style="margin: 20px 0;"></div>
+
+      <div class="content">
+        <ul class="result-details">
+          <li class="time">
+            <p>Time Left :</p>
+            <span><b>60</b>s</span>
+          </li>
+          <li class="mistake">
+            <p>Mistakes :</p>
+            <span>0</span>
+          </li>
+          <li class="cpm">
+            <p>CPM :</p>
+            <span>0</span>
+          </li>
+          <li class="accuracy">
+            <p>Accuracy :</p>
+            <span>0</span>
+          </li> 
+        </ul>
+      <div class="corner-button">
+         <button>Try Again</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
